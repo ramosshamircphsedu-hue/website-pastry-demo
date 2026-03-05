@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parachute Smoothies | Flavor from Above</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- CSS STYLES --- */
+        :root {
+            --sky-blue: #70d6ff;
+            --cloud-white: #ffffff;
+            --boba-brown: #7f5539;
+            --vanilla-yellow: #ffd670;
+            --berry-pink: #ff70a6;
+            --text-dark: #2d3436;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(180deg, var(--sky-blue) 0%, #e0f7ff 100%);
+            color: var(--text-dark);
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .logo-box {
+            display: inline-block;
+            position: relative;
+            animation: float 4s ease-in-out infinite; /* Floating effect */
+        }
+
+        .logo-box img {
+            width: 280px;
+            border-radius: 50%;
+            border: 8px solid white;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-25px); }
+        }
+
+        h1 {
+            font-family: 'Fredoka One', cursive;
+            font-size: 3.5rem;
+            color: white;
+            text-shadow: 3px 3px 0px rgba(0,0,0,0.1);
+            margin-top: 20px;
+        }
+
+        .tagline {
+            font-size: 1.3rem;
+            background: white;
+            color: var(--sky-blue);
+            padding: 8px 25px;
+            border-radius: 50px;
+            display: inline-block;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* Menu Grid */
+        .menu-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 50px 20px;
+            flex-wrap: wrap;
+        }
+
+        .smoothie-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            padding: 40px 30px;
+            width: 300px;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            border: 2px solid transparent;
+        }
+
+        .smoothie-card:hover {
+            transform: translateY(-10px);
+            background: white;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* Color Borders for each flavor */
+        .boba-card:hover { border-color: var(--boba-brown); }
+        .vanilla-card:hover { border-color: var(--vanilla-yellow); }
+        .berry-card:hover { border-color: var(--berry-pink); }
+
+        h3 {
+            font-family: 'Fredoka One', cursive;
+            margin-bottom: 10px;
+            color: #444;
+        }
+
+        /* CTA Button */
+        .cta-container {
+            text-align: center;
+            padding-bottom: 100px;
+        }
+
+        .order-btn {
+            background: var(--berry-pink);
+            color: white;
+            padding: 18px 45px;
+            font-size: 1.4rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 60px;
+            display: inline-block;
+            box-shadow: 0 10px 20px rgba(255, 112, 166, 0.3);
+            transition: 0.3s;
+        }
+
+        .order-btn:hover {
+            transform: scale(1.1);
+            background: #ff4d91;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            h1 { font-size: 2.2rem; }
+            .logo-box img { width: 200px; }
+        }
+        
+        
+   table {
+        margin: 50px auto;   /* Centers the table horizontally */
+        border-collapse: collapse;
+        text-align: center;
+    }
+
+    th, td {
+        border: 1px solid black;
+        padding: 10px 20px;
+    }
+
+    th {
+        background-color: #f2f2f2;
+    }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="logo-box">
+            <img src="unnamed%20(2).jpg" alt="Parachute Smoothies Logo">
+        </div>
+        <h1>Parachute Milkshakes</h1>
+        <div class="tagline">Soft Landings for Your Tastebuds</div>
+    </header>
+
+    <div class="menu-container">
+        <div class="smoothie-card boba-card">
+            <span class="card-icon">🍪</span>
+            <h3>oreo bomber</h3>
+            <p>Indulge in our creamy Vanilla Ice Cream blend, loaded with crunchy Oreo pieces, topped with a mountain of whipped cream, and drizzled in rich chocolate syrup.</p>
+        </div>
+
+        <div class="smoothie-card vanilla-card">
+            <span class="card-icon">🍌</span>
+            <h3>Yellow-Jacket</h3>
+            <p>Experience pure, creamy perfection with our Banana Milkshake! We blend premium Vanilla Ice Cream, fresh Bananas, and Cold Milk for a smooth, naturally sweet treat.</p>
+        </div>
+
+        <div class="smoothie-card berry-card">
+            <span class="card-icon">🍓</span>
+            <h3>strawberry lancher</h3>
+            <p>Fall in love with our Strawberry Milkshake! We blend creamy Vanilla Ice Cream with Cold Milk and Fresh Strawberries for that perfect, sun-ripened flavor.</p>
+            
+        </div>
+    </div>
+    
+  <table border="1" cellpadding="8" cellspacing="0">
+    <thead>
+        <tr>
+            <th>Flavour</th>
+            <th>Oreo Bomber</th>
+            <th>Yellow Jacket</th>
+            <th>Strawberry Lancher</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Small (Cost)</td>
+            <td>$7</td>
+            <td>$6</td>
+            <td>$6</td>
+        </tr>
+        <tr>
+            <td>Large (Cost)</td>
+            <td>$9</td>
+            <td>$8</td>
+            <td>$8</td>
+        </tr>
+    </tbody>
+</table>
+    
+    <div class="cta-container">
+        <a href="#" class="order-btn">Deploy a Smoothie!</a>
+    </div>
+
+</body>
+</html>
